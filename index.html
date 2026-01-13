@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background">
+        <div class="circle circle1"></div>
+        <div class="circle circle2"></div>
+        <div class="circle circle3"></div>
+    </div>
+
+    <div class="calculator-container">
+        <div class="calculator">
+            <div class="display-section">
+                <div class="history" id="history"></div>
+                <div class="display" id="display">0</div>
+            </div>
+
+            <div class="mode-toggle">
+                <button class="mode-btn active" data-mode="basic">BASIC</button>
+                <button class="mode-btn" data-mode="scientific">SCIENTIFIC</button>
+            </div>
+
+            <div class="buttons-container">
+                <div class="scientific-buttons hidden">
+                    <button class="btn sci-btn" data-action="sin">sin</button>
+                    <button class="btn sci-btn" data-action="cos">cos</button>
+                    <button class="btn sci-btn" data-action="tan">tan</button>
+                    <button class="btn sci-btn" data-action="log">log</button>
+
+                    <button class="btn sci-btn" data-action="sqrt">√</button>
+                    <button class="btn sci-btn" data-action="power">x²</button>
+                    <button class="btn sci-btn" data-action="pi">π</button>
+                    <button class="btn sci-btn" data-action="e">e</button>
+
+                    <button class="btn sci-btn" data-action="ln">ln</button>
+                    <button class="btn sci-btn" data-action="exp">exp</button>
+                    <button class="btn sci-btn" data-action="factorial">n!</button>
+                    <button class="btn sci-btn" data-action="reciprocal">1/x</button>
+                </div>
+
+                <div class="basic-buttons">
+                    <button class="btn function-btn" data-action="clear">AC</button>
+                    <button class="btn function-btn" data-action="delete">DEL</button>
+                    <button class="btn function-btn" data-action="percent">%</button>
+                    <button class="btn operator-btn" data-action="divide">÷</button>
+
+                    <button class="btn number-btn" data-number="7">7</button>
+                    <button class="btn number-btn" data-number="8">8</button>
+                    <button class="btn number-btn" data-number="9">9</button>
+                    <button class="btn operator-btn" data-action="multiply">×</button>
+
+                    <button class="btn number-btn" data-number="4">4</button>
+                    <button class="btn number-btn" data-number="5">5</button>
+                    <button class="btn number-btn" data-number="6">6</button>
+                    <button class="btn operator-btn" data-action="subtract">−</button>
+
+                    <button class="btn number-btn" data-number="1">1</button>
+                    <button class="btn number-btn" data-number="2">2</button>
+                    <button class="btn number-btn" data-number="3">3</button>
+                    <button class="btn operator-btn" data-action="add">+</button>
+
+                    <button class="btn number-btn span-two" data-number="0">0</button>
+                    <button class="btn number-btn" data-number=".">.</button>
+                    <button class="btn equals-btn" data-action="equals">=</button>
+                </div>
+            </div>
+
+            <div class="keyboard-info">
+                Keyboard: <span>Numbers • Operators • Enter • Escape • Backspace</span>
+            </div>
+
+            <div class="theme-toggle">
+                <button class="theme-btn" id="themeToggle">
+                    <span class="theme-icon">🌙</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
